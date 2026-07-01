@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BuildPro | Contact Us</title>
+<link rel="icon" type="image/png" href="logo.png">
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<!-- Font Awesome CDN for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+
+<style>
+
+/* ROOT COLORS */
+:root{
+  --primary-color: #ff8c1a;
+  --secondary-color: #ffa94d;
+  --dark-bg: #020617;
+  --nav-bg: #0f172a;
+  --text-light: #ffffff;
+  --text-muted: #cbd5e1;
+  --border-dark: #1e293b;
+  --body-bg: #f5f7fa;
+}
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:var(--body-bg);
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:linear-gradient(90deg,#0f172a,#1e293b);
+  z-index:1000;
+}
+
+/* NAVBAR */
+.navbar{
+  width:100%;
+  padding:8px 50px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* LOGO */
+.logo img{
+  height:72px;
+}
+
+/* NAV LINKS */
+.nav-links{
+  display:flex;
+  gap:36px;
+  align-items:center;
+}
+
+.nav-links a{
+  color:#ffffff;
+  text-decoration:none;
+  font-size:20px;
+  font-weight:500;
+  position:relative;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+  color:#ff8c1a;
+}
+
+/* underline */
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0;
+  height:2px;
+  background:#ff8c1a;
+  transition:0.3s;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after{
+  width:100%;
+}
+
+/* MOBILE ICON */
+.menu-toggle{
+  display:none;
+  font-size:28px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* MOBILE VIEW */
+@media(max-width:768px){
+  .navbar{
+    padding:8px 18px;
+  }
+
+  .logo img{
+    height:56px;
+  }
+
+  .menu-toggle{
+    display:block;
+  }
+
+  .nav-links{
+    position:fixed;
+    top:0;
+    right:-100%;
+    width:70%;
+    height:100vh;
+    background:#0f172a;
+    flex-direction:column;
+    align-items:center;
+    padding-top:90px;
+    gap:24px;
+    transition:0.3s;
+  }
+
+  .nav-links.active{
+    right:0;
+  }
+}
+
+/* CLOSE BUTTON */
+.close-btn{
+  display:none;
+  position:absolute;
+  top:18px;
+  right:18px;
+  font-size:28px;
+  color:#fff;
+  cursor:pointer;
+}
+
+@media(max-width:768px){
+  .close-btn{
+    display:block;
+  }
+}
+
+
+
+
+/* CONTACT PAGE */
+.contact-hero{
+  min-height:100vh;
+  height:auto;
+  background:linear-gradient(to right,rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+  url('https://images.unsplash.com/photo-1556761175-4b46a572b786') center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+  padding: 120px 20px 80px;
+}
+
+.hero-content{
+  max-width: 900px;
+  width: 100%;
+}
+
+.contact-hero h1{
+  font-size:48px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero-subtitle{
+  font-size: 24px;
+  color: var(--secondary-color);
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.hero-description{
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 50px;
+  color: #e2e8f0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-stats{
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 50px;
+}
+
+.stat-item{
+  text-align: center;
+}
+
+.stat-number{
+  display: block;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.stat-label{
+  font-size: 14px;
+  color: #cbd5e1;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hero-cta{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cta-primary, .cta-secondary{
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cta-primary{
+  background: var(--primary-color);
+  color: #000;
+}
+
+.cta-primary:hover{
+  background: var(--secondary-color);
+  transform: translateY(-2px);
+}
+
+.cta-secondary{
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.cta-secondary:hover{
+  background: #fff;
+  color: var(--nav-bg);
+}
+
+/* HERO RESPONSIVE STYLES */
+@media(max-width: 768px){
+  .contact-hero{
+    min-height: 100vh;
+    padding: 100px 15px 60px;
+  }
+  
+  .contact-hero h1{
+    font-size: 36px;
+    margin-bottom: 18px;
+  }
+  
+  .hero-subtitle{
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-description{
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+  
+  .hero-stats{
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  
+  .stat-number{
+    font-size: 28px;
+    margin-bottom: 6px;
+  }
+  
+  .stat-label{
+    font-size: 12px;
+  }
+  
+  .hero-cta{
+    gap: 15px;
+  }
+  
+  .cta-primary, .cta-secondary{
+    padding: 12px 25px;
+    font-size: 15px;
+  }
+}
+
+@media(max-width: 480px){
+  .contact-hero{
+    min-height: 100vh;
+    padding: 90px 15px 50px;
+  }
+  
+  .contact-hero h1{
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+  
+  .hero-subtitle{
+    font-size: 18px;
+    margin-bottom: 18px;
+  }
+  
+  .hero-description{
+    font-size: 15px;
+    margin-bottom: 35px;
+  }
+  
+  .hero-stats{
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 35px;
+  }
+  
+  .stat-item{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .stat-number{
+    font-size: 24px;
+    margin-bottom: 0;
+  }
+  
+  .stat-label{
+    font-size: 11px;
+  }
+  
+  .hero-cta{
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .cta-primary, .cta-secondary{
+    width: 200px;
+    justify-content: center;
+    padding: 14px 25px;
+  }
+}
+
+.contact-section{
+  display:flex;
+  gap:50px;
+  margin-top:50px;
+  padding-bottom:80px;
+}
+
+.contact-info, .contact-form{
+  flex:1;
+  background:#fff;
+  padding:40px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-info h2, .contact-form h2{
+  color:var(--nav-bg);
+  margin-bottom:20px;
+}
+
+.contact-info p{
+  color:#475569;
+  margin-bottom:15px;
+  line-height:1.7;
+}
+
+.contact-info p span{
+  font-weight:600;
+  color:var(--primary-color);
+}
+
+.contact-info a{
+  color:var(--primary-color);
+  text-decoration:none;
+}
+
+.contact-info a:hover{
+  text-decoration:underline;
+}
+
+.contact-form form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.contact-form input, .contact-form textarea, .contact-form select{
+  padding:12px 15px;
+  border-radius:8px;
+  border:1px solid #cbd5e1;
+  font-size:15px;
+  resize:none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-form select{
+  cursor: pointer;
+  background: white;
+  color: #333;
+}
+
+.contact-form select option{
+  padding: 10px;
+}
+
+/* Phone Input Wrapper */
+.phone-input-wrapper{
+  display: flex;
+  gap: 10px;
+}
+
+.phone-input-wrapper .country-code{
+  width: 180px;
+  flex-shrink: 0;
+}
+
+.phone-input-wrapper .phone-number{
+  flex: 1;
+}
+
+.contact-form button{
+  padding:14px 20px;
+  border:none;
+  border-radius:30px;
+  background:var(--primary-color);
+  color:#000;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.contact-form button:hover{
+  background:var(--secondary-color);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .contact-section{ flex-direction:column; }
+}
+
+@media(max-width:600px){
+  .phone-input-wrapper{
+    flex-direction: column;
+  }
+  
+  .phone-input-wrapper .country-code{
+    width: 100%;
+  }
+}
+
+/* LOCATION SECTION */
+.location-section{
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  padding: 80px 0;
+  margin-top: 50px;
+}
+
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 50px;
+}
+
+.location-content{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.location-info h2{
+  color: var(--nav-bg);
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.location-info > p{
+  color: #475569;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.location-details{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.location-item{
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.location-item:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.location-item i{
+  color: var(--primary-color);
+  font-size: 24px;
+  margin-top: 5px;
+  min-width: 24px;
+}
+
+.location-item h4{
+  color: var(--nav-bg);
+  font-size: 18px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.location-item p{
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.location-map{
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+.location-map iframe{
+  width: 100%;
+  height: 400px;
+  border: none;
+  display: block;
+}
+
+/* LOCATION RESPONSIVE STYLES */
+@media(max-width: 1024px){
+  .container{
+    padding: 20px 30px;
+  }
+  
+  .location-content{
+    gap: 40px;
+  }
+  
+  .location-info h2{
+    font-size: 32px;
+  }
+  
+  .location-info > p{
+    font-size: 16px;
+  }
+}
+
+@media(max-width: 900px){
+  .location-section{
+    padding: 60px 0;
+  }
+  
+  .location-content{
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  
+  .location-info h2{
+    font-size: 28px;
+    text-align: center;
+  }
+  
+  .location-info > p{
+    text-align: center;
+    font-size: 16px;
+  }
+  
+  .location-map iframe{
+    height: 350px;
+  }
+}
+
+@media(max-width: 768px){
+  .container{
+    padding: 15px 20px;
+  }
+  
+  .location-section{
+    padding: 50px 0;
+  }
+  
+  .location-details{
+    gap: 20px;
+  }
+  
+  .location-item{
+    padding: 20px;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  
+  .location-item i{
+    margin-top: 0;
+  }
+  
+  .location-info h2{
+    font-size: 24px;
+  }
+  
+  .location-info > p{
+    font-size: 15px;
+  }
+  
+  .location-map iframe{
+    height: 300px;
+  }
+}
+
+@media(max-width: 480px){
+  .location-section{
+    padding: 40px 0;
+    margin-top: 30px;
+  }
+  
+  .container{
+    padding: 10px 15px;
+  }
+  
+  .location-content{
+    gap: 30px;
+  }
+  
+  .location-info h2{
+    font-size: 22px;
+  }
+  
+  .location-info > p{
+    font-size: 14px;
+  }
+  
+  .location-item{
+    padding: 15px;
+  }
+  
+  .location-item h4{
+    font-size: 16px;
+  }
+  
+  .location-item p{
+    font-size: 14px;
+  }
+  
+  .location-map iframe{
+    height: 250px;
+  }
+}
+
+/* FOOTER */
+.footer{
+  background: radial-gradient(circle at top, #0b1220, #020617);
+  color:#cbd5e1;
+  padding:60px 70px 25px;
+}
+
+.footer-container{
+  display:grid;
+  grid-template-columns: 2fr 1fr 1.2fr 1.5fr;
+  gap:50px;
+}
+
+/* BRAND */
+.brand img{
+  width:70px;
+  margin-bottom:10px;
+  transition: 0.3s;
+}
+
+.brand h2{
+  color:#f59e0b;
+  margin:5px 0 12px;
+  font-size:26px;
+}
+
+.brand p{
+  font-size:14px;
+  line-height:1.6;
+  max-width:320px;
+}
+
+/* SOCIAL */
+.social{
+  display:flex;
+  gap:12px;
+  margin-top:20px;
+}
+
+.social a{
+  width:45px;
+  height:45px;
+  background:#f59e0b;
+  color:#020617;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  font-size:16px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.social a:hover{
+  background:#fb923c;
+  transform:translateY(-3px);
+}
+
+/* HEADINGS */
+.footer h3{
+  color:#f59e0b;
+  margin-bottom:18px;
+  font-size:18px;
+}
+
+/* LISTS */
+.footer ul{
+  list-style:none;
+  padding:0;
+}
+
+.footer ul li{
+  margin-bottom:12px;
+  font-size:16px;
+}
+
+.footer ul li a{
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.footer ul li a:hover{
+  color:#f59e0b;
+  transform: translateX(5px);
+}
+
+.footer ul li:hover{
+  color:#f59e0b;
+}
+
+/* CONTACT */
+.contact li{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  margin-bottom:14px;
+  font-size:16px;
+}
+
+.contact span{
+  color:#f59e0b;
+  font-size:16px;
+}
+
+/* DIVIDER */
+.footer-line{
+  margin:40px 0 15px;
+  border-top:1px solid #1f2937;
+}
+
+/* BOTTOM */
+.footer-bottom{
+  text-align:center;
+  font-size:18px;
+  color:#94a3b8;
+}
+
+/* MENTOR SECTION */
+.mentor-section{
+  text-align: center;
+  padding: 20px 0;
+  color: #cbd5e1;
+  font-size: 16px;
+}
+
+.mentor-section a{
+  color: #f59e0b;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.mentor-section a:hover{
+  color: #ffa94d;
+  text-decoration: underline;
+}
+
+/* RESPONSIVE STYLES */
+/* Medium screens: tablets */
+@media(max-width:1024px){
+  .footer-container{
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap:30px;
+  }
+  .brand p{
+    max-width:250px;
+    font-size:16px;
+  }
+  .social a{
+    width:40px;
+    height:40px;
+    font-size:20px;
+  }
+  .footer h3{
+    font-size:20px;
+  }
+}
+
+/* Smaller tablets / large phones */
+@media(max-width:900px){
+  .footer-container{
+    grid-template-columns: 1fr 1fr;
+    gap:25px;
+  }
+  .brand img{
+    width:60px;
+  }
+  .brand h2{
+    font-size:22px;
+  }
+  .brand p{
+    font-size:15px;
+    max-width:100%;
+  }
+}
+
+/* Mobile screens */
+@media(max-width:600px){
+  .footer-container{
+    grid-template-columns: 1fr;
+    gap:20px;
+  }
+  .footer{
+    padding:40px 25px 20px;
+  }
+  .brand img{
+    width:50px;
+  }
+  .brand h2{
+    font-size:20px;
+  }
+  .brand p{
+    font-size:14px;
+  }
+  .social{
+    justify-content:flex-start;
+  }
+  .social a{
+    width:35px;
+    height:35px;
+    font-size:18px;
+  }
+  .footer h3{
+    font-size:16px;
+  }
+  .footer ul li, .contact li{
+    font-size:16px;
+  }
+  .footer-bottom{
+    font-size:16px;
+  }
+}
+
+/* SUCCESS MODAL STYLES */
+.success-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease;
+}
+
+.success-modal.show {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+}
+
+.modal-container {
+  position: relative;
+  background: white;
+  border-radius: 20px;
+  padding: 50px 40px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.5s ease;
+  z-index: 10001;
+}
+
+.modal-checkmark {
+  margin: 0 auto 30px;
+}
+
+.checkmark {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.checkmark-circle {
+  stroke: #4CAF50;
+  stroke-width: 2;
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.checkmark-check {
+  stroke: #4CAF50;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.6s forwards;
+}
+
+.modal-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.modal-message {
+  font-size: 18px;
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.modal-close-btn {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: #000;
+  border: none;
+  padding: 15px 50px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(255, 140, 26, 0.4);
+}
+
+.modal-close-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(255, 140, 26, 0.6);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes stroke {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Modal Mobile Responsive */
+@media(max-width: 600px) {
+  .modal-container {
+    padding: 40px 25px;
+    width: 95%;
+  }
+  
+  .checkmark {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .modal-title {
+    font-size: 26px;
+  }
+  
+  .modal-message {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .modal-close-btn {
+    padding: 12px 40px;
+    font-size: 16px;
+  }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="navbar">
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+
+    <!-- HAMBURGER -->
+    <div class="menu-toggle" onclick="openMenu()">☰</div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="navLinks">
+      <span class="close-btn" onclick="closeMenu()">✖</span>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="project.html">Projects</a>
+      <a href="service.html">Services</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+
+ 
+
+<section class="contact-hero">
+  <div class="hero-content">
+    <h1>Contact us</h1>
+    <p class="hero-subtitle">Let's Build Your Dream Project Together</p>
+    <p class="hero-description">Ready to start your construction journey? Our expert team is here to help you every step of the way. From initial consultation to project completion, we're committed to delivering excellence.</p>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-number">500+</span>
+        <span class="stat-label">Projects Completed</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">15+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">24/7</span>
+        <span class="stat-label">Support Available</span>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a href="#contact-form" class="cta-primary">Get Free Quote</a>
+      <a href="tel:01111220607" class="cta-secondary">
+        <i class="fas fa-phone"></i>
+        Call Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section container" id="contact-form">
+  <!-- Contact Info -->
+  <div class="contact-info">
+    <h2>Get in Touch</h2>
+    <p><span>📍 Address:</span> Unit no. 110, Level 11, Menara K1, Commerce OneOff JLN Kelang Lama, 59000 Kuala Lumpur, Malaysia</p>
+    <p><span>📞 Phone:</span> 011-11220607</p>
+    <p><span>✉ Email:</span> 
+      <a href="mailto:business@berkatengg.my">business@berkatengg.my</a> | 
+      <a href="mailto:enquiry@berkatengg.my">enquiry@berkatengg.my</a> | 
+      <a href="mailto:hrmanager@berkatengg.my">hrmanager@berkatengg.my</a>
+    </p>
+    <p>We are always ready to discuss your project requirements. Reach out and let's build something great together!</p>
+  </div>
+
+  <!-- Contact Form -->
+  <div class="contact-form">
+    <h2>Send Us a Message</h2>
+    <form action="send-email.php" method="POST" id="contactForm">
+      <input type="text" name="name" placeholder="Your Name *" required>
+      
+      <input type="email" name="email" placeholder="Your Email *" required>
+      
+      <div class="phone-input-wrapper">
+        <select name="countryCode" class="country-code" required>
+          <option value="+60" selected>🇲🇾 +60 (Malaysia)</option>
+          <option value="+91">🇮🇳 +91 (India)</option>
+          <option value="+1">🇺🇸 +1 (USA)</option>
+          <option value="+44">🇬🇧 +44 (UK)</option>
+          <option value="+61">🇦🇺 +61 (Australia)</option>
+          <option value="+65">🇸🇬 +65 (Singapore)</option>
+          <option value="+86">🇨🇳 +86 (China)</option>
+          <option value="+81">🇯🇵 +81 (Japan)</option>
+          <option value="+82">🇰🇷 +82 (South Korea)</option>
+          <option value="+971">🇦🇪 +971 (UAE)</option>
+          <option value="+966">🇸🇦 +966 (Saudi Arabia)</option>
+          <option value="+974">🇶🇦 +974 (Qatar)</option>
+          <option value="+33">🇫🇷 +33 (France)</option>
+          <option value="+49">🇩🇪 +49 (Germany)</option>
+          <option value="+39">🇮🇹 +39 (Italy)</option>
+          <option value="+34">🇪🇸 +34 (Spain)</option>
+          <option value="+7">🇷🇺 +7 (Russia)</option>
+          <option value="+27">🇿🇦 +27 (South Africa)</option>
+          <option value="+234">🇳🇬 +234 (Nigeria)</option>
+          <option value="+20">🇪🇬 +20 (Egypt)</option>
+          <option value="+52">🇲🇽 +52 (Mexico)</option>
+          <option value="+55">🇧🇷 +55 (Brazil)</option>
+          <option value="+54">🇦🇷 +54 (Argentina)</option>
+          <option value="+62">🇮🇩 +62 (Indonesia)</option>
+          <option value="+63">🇵🇭 +63 (Philippines)</option>
+          <option value="+66">🇹🇭 +66 (Thailand)</option>
+          <option value="+84">🇻🇳 +84 (Vietnam)</option>
+          <option value="+92">🇵🇰 +92 (Pakistan)</option>
+          <option value="+880">🇧🇩 +880 (Bangladesh)</option>
+          <option value="+94">🇱🇰 +94 (Sri Lanka)</option>
+        </select>
+        <input type="tel" name="phone" class="phone-number" placeholder="Phone Number *" pattern="[0-9]{6,15}" required>
+      </div>
+      
+      <select name="subject" required>
+        <option value="" disabled selected>Select Service / Inquiry Type *</option>
+        <option value="Civil & Structural Engineering">Civil & Structural Engineering</option>
+        <option value="Building Construction">Building Construction</option>
+        <option value="M&E Services">M&E Services (Mechanical & Electrical)</option>
+        <option value="Infrastructure Development">Infrastructure Development</option>
+        <option value="Project Management">Project Management</option>
+        <option value="Architectural Design">Architectural Design</option>
+        <option value="Site Supervision">Site Supervision</option>
+        <option value="Consultation Services">Consultation Services</option>
+        <option value="General Inquiry">General Inquiry</option>
+        <option value="Career Opportunities">Career Opportunities</option>
+        <option value="Other">Other</option>
+      </select>
+      
+      <textarea name="message" rows="6" placeholder="Your Message *" required></textarea>
+      
+      <button type="submit" id="submitBtn">Send Message</button>
+      <div id="formMessage" style="display:none; margin-top:10px; padding:10px; border-radius:5px; text-align:center;"></div>
+    </form>
+  </div>
+</section>
+
+<!-- LOCATION SECTION -->
+<section class="location-section">
+  <div class="container">
+    <div class="location-content">
+      <div class="location-info">
+        <h2>Our Location</h2>
+        <p>Visit us at our office in Kuala Lumpur, Malaysia. We're conveniently located at Menara K1 on Jalan Kelang Lama and easily accessible by public transport.</p>
+        <div class="location-details">
+          <div class="location-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Address</h4>
+              <p>Unit no. 110, Level 11, Menara K1<br>Commerce OneOff JLN Kelang Lama<br>59000 Kuala Lumpur, Malaysia</p>
+            </div>
+          </div>
+          <div class="location-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Business Hours</h4>
+              <p>Monday - Friday: 9:00 AM - 5:00 PM<br>Saturday: Week Off<br>Sunday: Closed</p>
+            </div>
+          </div>
+          <div class="location-item">
+            <i class="fas fa-directions"></i>
+            <div>
+              <h4>Getting Here</h4>
+              <p>
+                <strong>By LRT:</strong> Pantai Dalam LRT Station (5 min walk)<br>
+                <strong>By Bus:</strong> RapidKL routes U63, U67, U70 stop nearby<br>
+                <strong>By Car:</strong> Off Jalan Kelang Lama (Old Klang Road)<br>
+                <strong>Parking:</strong> On-site parking available at Menara K1
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="location-map">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.9437851749887!2d101.67094931475395!3d3.109635997700858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc4ed622c41e8d%3A0x2b8e2b5c5e5c5e5c!2sMenara%20K1%2C%20Jalan%20Kelang%20Lama%2C%2059000%20Kuala%20Lumpur%2C%20Federal%20Territory%20of%20Kuala%20Lumpur%2C%20Malaysia!5e0!3m2!1sen!2sin!4v1640000000000!5m2!1sen!2sin"
+          width="100%" 
+          height="400" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- BRAND WITH LOGO -->
+    <div class="brand">
+      <img src="logo.png" alt="Berkat Engineering Logo">
+      <h2>Berkat Engineering</h2>
+      <p>Building strength and engineering trust through quality construction solutions and professional service excellence.</p>
+      <!-- SOCIAL MEDIA ICONS -->
+      <div class="social">
+        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-pinterest-p"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html" style="color: inherit; text-decoration: none;">Home</a></li>
+        <li><a href="about.html" style="color: inherit; text-decoration: none;">About Us</a></li>
+        <li><a href="service.html" style="color: inherit; text-decoration: none;">Services</a></li>
+        <li><a href="project.html" style="color: inherit; text-decoration: none;">Projects</a></li>
+        <li><a href="contact.html" style="color: inherit; text-decoration: none;">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- SERVICES -->
+    <div>
+      <h3>Services</h3>
+      <ul>
+        <li>Civil & Structural</li>
+        <li>Building Construction</li>
+        <li>M&E Services</li>
+        <li>Infrastructure</li>
+        <li>Project Management</li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div>
+      <h3>Contact Info</h3>
+      <ul class="contact">
+        <li><span>📍</span> Unit no. 110, Level 11, Menara K1<br>Commerce OneOff JLN Kelang Lama<br>59000 Kuala Lumpur, Malaysia</li>
+        <li><span>📞</span> 011-11220607</li>
+        <li><span>✉️</span> business@berkatengg.my</li>
+        <li><span>✉️</span> enquiry@berkatengg.my</li>
+        <li><span>✉️</span> hrmanager@berkatengg.my</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-line"></div>
+
+
+
+  <div class="footer-bottom">
+    © 2024 Berkat Engineering & Construction. All rights reserved.
+  </div>
+    <div class="mentor-section">
+            A member of <a href="mentor.html" target="_blank">MENTOR</a> Group
+        </div>
+</footer>
+
+<!-- Success Modal -->
+<div id="successModal" class="success-modal">
+  <div class="modal-overlay" onclick="closeSuccessModal()"></div>
+  <div class="modal-container">
+    <div class="modal-checkmark">
+      <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+        <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+        <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+      </svg>
+    </div>
+    <h2 class="modal-title">Submitted Successfully!</h2>
+    <p class="modal-message">Thank you for reaching out to us. We have received your message and will get back to you as soon as possible.</p>
+    <button class="modal-close-btn" onclick="closeSuccessModal()">OK</button>
+  </div>
+</div>
+
+<script>
+function openMenu(){
+  document.getElementById("navLinks").classList.add("active");
+}
+function closeMenu(){
+  document.getElementById("navLinks").classList.remove("active");
+}
+
+// Success Modal Functions
+function showSuccessModal() {
+  const modal = document.getElementById('successModal');
+  modal.classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeSuccessModal() {
+  const modal = document.getElementById('successModal');
+  modal.classList.remove('show');
+  document.body.style.overflow = 'auto';
+}
+
+// Contact Form Handling with AJAX
+document.addEventListener('DOMContentLoaded', function() {
+  const contactForm = document.getElementById('contactForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const formMessage = document.getElementById('formMessage');
+  
+  if (contactForm) {
+    contactForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Disable submit button to prevent double submission
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+      
+      // Collect form data
+      const formData = new FormData(contactForm);
+      
+      // Send form data via AJAX
+      fetch('send-email.php', {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        // Show success modal
+        showSuccessModal();
+        
+        // Reset form
+        contactForm.reset();
+        
+        // Re-enable submit button
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Message';
+      })
+      .catch(error => {
+        // Show error message inline
+        formMessage.style.display = 'block';
+        formMessage.style.backgroundColor = '#f8d7da';
+        formMessage.style.color = '#721c24';
+        formMessage.style.border = '1px solid #f5c6cb';
+        formMessage.textContent = 'Oops! Something went wrong. Please try again or contact us directly at business@berkatengg.my';
+        
+        // Re-enable submit button
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Message';
+        
+        console.error('Error:', error);
+        
+        // Hide error message after 7 seconds
+        setTimeout(() => {
+          formMessage.style.display = 'none';
+        }, 7000);
+      });
+    });
+  }
+});
+</script>
+
+
+</body>
+</html>
